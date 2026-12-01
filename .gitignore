@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Pygame / editor cruft
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# Temporary staging folder used when syncing files from Google Drive
+google_drive/
