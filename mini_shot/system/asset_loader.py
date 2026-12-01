@@ -43,16 +43,19 @@ class GameAssets:
         self.enemy_walk_right = self._load_sequence("R", 1, 8, suffix="E", fallback=self.enemy_idle)
         self.enemy_walk_left = self._load_sequence("L", 1, 8, suffix="E", fallback=self.enemy_idle)
 
-        self.sniper_left = self._load_image("sEstandL.png", (64, 64))
-        self.sniper_right = self._load_image("sEstandR.png", (64, 64))
-        self.shotgun_left = self._load_image("standSL.png", (64, 64))
-        self.shotgun_right = self._load_image("standSR.png", (64, 64))
+        # The "standS*" sprites are frames of the Pt* (sniper) family - they are
+        # byte-identical to PtL12/PtR12 - while "sEstand*" matches the sE*
+        # (shotgun) family, so the sniper/shotgun idles are mapped accordingly.
+        self.sniper_left = self._load_image("standSL.png", (64, 64))
+        self.sniper_right = self._load_image("standSR.png", (64, 64))
+        self.shotgun_left = self._load_image("sEstandL.png", (64, 64))
+        self.shotgun_right = self._load_image("sEstandR.png", (64, 64))
 
         # Extra enemy animation sets shipped in the asset pack
-        self.shotgun_walk_left = self._load_sequence("sEL", 1, 11, fallback=self.sniper_left)
-        self.shotgun_walk_right = self._load_sequence("sER", 1, 11, fallback=self.sniper_right)
-        self.sniper_walk_left = self._load_sequence("PtL", 1, 12, fallback=self.shotgun_left)
-        self.sniper_walk_right = self._load_sequence("PtR", 1, 12, fallback=self.shotgun_right)
+        self.shotgun_walk_left = self._load_sequence("sEL", 1, 11, fallback=self.shotgun_left)
+        self.shotgun_walk_right = self._load_sequence("sER", 1, 11, fallback=self.shotgun_right)
+        self.sniper_walk_left = self._load_sequence("PtL", 1, 12, fallback=self.sniper_left)
+        self.sniper_walk_right = self._load_sequence("PtR", 1, 12, fallback=self.sniper_right)
         self.sniper_aim_down_left = self._load_image("aimDownL.png", (64, 64), fallback=self.sniper_left)
         self.sniper_aim_down_right = self._load_image("aimDownR.png", (64, 64), fallback=self.sniper_right)
 
