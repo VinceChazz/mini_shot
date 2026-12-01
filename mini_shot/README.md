@@ -47,9 +47,10 @@ sequence is simply `<prefix>1.png … <prefix>N.png`:
 | `dieR/L1…3` | 3 | Death |
 | `standRE` / `standLE` | 1 | Enemy idle |
 | `R*E` / `L*E` (1…8) | 8 | Enemy walk |
+| `standSL` / `standSR` | 1 | Sniper enemy idle |
 | `PtR/PtL1…12`, `aimDownR/L` | 12 + 1 | Sniper enemy walk / aim down |
-| `sER/sEL1…11`, `sEstandR/L` | 11 + 1 | Shotgun enemy walk / idle |
-| `standSR` / `standSL` | 1 | Second enemy type idle |
+| `sEstandL` / `sEstandR` | 1 | Shotgun enemy idle |
+| `sER/sEL1…11` | 11 | Shotgun enemy walk |
 | `bulletR` / `bulletL` | 1 | Projectiles |
 
 Backgrounds: `bg.jpg` and `bg_upper.jpg` (parallax layer).
