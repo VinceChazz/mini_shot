@@ -1,0 +1,10 @@
+# system/settings.py
+
+SCREEN_WIDTH = 1000
+SCREEN_HEIGHT = 600
+FPS = 60
+TITLE = "Mini Shot"
+
+RIFLE_MAG = 40
+PISTOL_MAG = 10
+GRAVITY = 0.9
